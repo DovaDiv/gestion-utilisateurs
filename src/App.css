@@ -1,0 +1,174 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f0df;
+  color: #414936;
+}
+
+#root {
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+/* Main Container */
+.App {
+  max-width: 950px;
+  margin: auto;
+  padding: 35px;
+  background-color: #fffdf4;
+  border: 3px solid #a5ad82;
+  border-radius: 22px;
+  box-shadow: 6px 6px 0 #c8cbb1;
+}
+
+/* Main Title */
+h1 {
+  text-align: center;
+  background-color: #87966b;
+  color: #fffdf4;
+  padding: 22px;
+  border-radius: 15px;
+  font-size: 30px;
+  margin-top: 0;
+  margin-bottom: 30px;
+  border: 2px solid #6d7b55;
+}
+
+/* Add User Form */
+.formulaire-utilisateur {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  margin-bottom: 30px;
+  background-color: #eef0df;
+  border: 2px solid #c4cba9;
+  border-radius: 16px;
+}
+
+.formulaire-utilisateur input {
+  width: 220px;
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #414936;
+  background-color: #fffdf4;
+  border: 2px solid #c4cba9;
+  border-radius: 8px;
+  outline: none;
+}
+
+.formulaire-utilisateur input:focus {
+  border-color: #87966b;
+  box-shadow: 0 0 0 3px #dce2c9;
+}
+
+.formulaire-utilisateur button {
+  padding: 10px 20px;
+  background-color: #87966b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.formulaire-utilisateur button:hover {
+  background-color: #6d7b55;
+  transform: translateY(-2px);
+}
+
+/* User List */
+.liste-container h2 {
+  color: #596747;
+  font-size: 25px;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #d5dac2;
+}
+
+/* Users Grid */
+.utilisateurs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+/* User Cards */
+.utilisateur-card {
+  background-color: #f5f3e6;
+  border: 2px solid #c4cba9;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 3px 3px 0 #dce0cc;
+  transition: transform 0.2s;
+}
+
+.utilisateur-card:hover {
+  transform: translateY(-3px);
+}
+
+.utilisateur-nom {
+  font-size: 18px;
+  font-weight: bold;
+  color: #414936;
+  margin-top: 0;
+  margin-bottom: 18px;
+}
+
+/* Action Buttons */
+.utilisateur-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.utilisateur-actions button,
+.edition-form button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.btn-modifier,
+.edition-form button {
+  background-color: #87966b;
+}
+
+.btn-supprimer {
+  background-color: #bd806f;
+}
+
+.btn-modifier:hover,
+.edition-form button:hover {
+  background-color: #6d7b55;
+}
+
+.btn-supprimer:hover {
+  background-color: #a76657;
+}
+
+/* Edit Input */
+.edition-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.edition-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  border: 2px solid #c4cba9;
+  border-radius: 8px;
+  outline: none;
+}
